@@ -1,0 +1,26 @@
+﻿# Reference
+
+## PowerShell
+```powershell
+Get-Service | Sort-Object Status, DisplayName
+git status
+git add .
+git commit -m "Message"
+
+## 2) (Optional) Add **About** to the menu
+You already have `docs\about.md`. If you want it in the top nav, run:
+
+```powershell
+(Get-Content .\mkdocs.yml -Raw) -replace 'nav:\s*\- Home: index\.md', "nav:`n  - Home: index.md`n  - About: about.md" | Set-Content .\mkdocs.yml -Encoding UTF8
+git config --global user.name "Amber"
+git config --global user.email "amber@example.com"
+@'
+# MkDocs build output
+/site/
+
+# Windows junk
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/

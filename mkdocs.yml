@@ -1,0 +1,19 @@
+﻿site_name: "Amber's Notes"
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Notes: notes.md
+  - Reference: reference.md
+  - Projects: projects.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
